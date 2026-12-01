@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="219.61949999999996"
+            width="218.1315"
             height="8"
             fill="#3D6117"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="219.61949999999996"
+            x="218.1315"
             y="0"
-            width="132.85049999999998"
+            width="132.0135"
             height="8"
             fill="#dea584"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="352.4699999999999"
+            x="350.145"
             y="0"
-            width="57.474"
+            width="57.102"
             height="8"
             fill="#3572A5"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="409.9439999999999"
+            x="407.24699999999996"
             y="0"
-            width="23.528999999999996"
+            width="23.3895"
             height="8"
             fill="#3178c6"
           />
@@ -176,9 +176,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="433.4729999999999"
+            x="430.63649999999996"
             y="0"
-            width="17.205"
+            width="17.019000000000002"
             height="8"
             fill="#f34b7d"
           />
@@ -186,9 +186,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="450.6779999999999"
+            x="447.65549999999996"
             y="0"
-            width="5.9055"
+            width="5.859"
             height="8"
             fill="#00ADD8"
           />
@@ -196,49 +196,49 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="456.5834999999999"
+            x="453.51449999999994"
             y="0"
-            width="5.672999999999999"
+            width="5.6265"
             height="8"
-            fill="#000080"
+            fill="#858585"
           />
         
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="462.2564999999999"
+            x="459.14099999999996"
             y="0"
-            width="4.5105"
+            width="5.6265"
             height="8"
-            fill="#858585"
+            fill="#000080"
           />
         
       
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#3D6117" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TeX - 448 hrs 32 mins
+        TeX - 448 hrs 45 mins
       </text>
     </g>
   
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#dea584" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Rust - 271 hrs 19 mins
+        Rust - 271 hrs 36 mins
       </text>
     </g>
   
     <g transform="translate(25, 50)">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python - 117 hrs 23 mins
+        Python - 117 hrs 25 mins
       </text>
     </g>
   
     <g transform="translate(230, 50)">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript - 48 hrs 2 mins
+        TypeScript - 48 hrs 3 mins
       </text>
     </g>
   
@@ -257,16 +257,16 @@
     </g>
   
     <g transform="translate(25, 100)">
-      <circle cx="5" cy="6" r="5" fill="#000080" />
+      <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Lua - 11 hrs 34 mins
+        GDScript3 - 11 hrs 35 mins
       </text>
     </g>
   
     <g transform="translate(230, 100)">
-      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <circle cx="5" cy="6" r="5" fill="#000080" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Bash - 9 hrs 16 mins
+        Lua - 11 hrs 34 mins
       </text>
     </g>
   
